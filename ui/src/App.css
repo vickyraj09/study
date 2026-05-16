@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+  color: white;
+}
+
+.app{
+  width: 100%;
+  min-height: 100vh;
+  padding: 50px 8%;
+}
+
+.app h1{
+  text-align: center;
+  font-size: 55px;
+  margin-bottom: 90px;
+  font-weight: 700;
+  line-height: 1.2;
+  background: linear-gradient(to right, #38bdf8, #818cf8);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  overflow: visible;
+}
+
+.jokes-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+}
+
+.joke-card{
+  position: relative;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 28px;
+  overflow: hidden;
+  transition: 0.4s ease;
+  cursor: pointer;
+}
+
+.joke-card::before{
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  background: rgba(56, 189, 248, 0.2);
+  border-radius: 50%;
+  top: -70px;
+  right: -70px;
+}
+
+.joke-card:hover{
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.joke-card h6{
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(to right, #38bdf8, #818cf8);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: white;
+  font-weight: 600;
+}
+
+.joke-card h2{
+  font-size: 24px;
+  margin-bottom: 18px;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.joke-card p{
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
